@@ -67,7 +67,7 @@ func (p *cursorProvider) Schema(_ context.Context, _ provider.SchemaRequest, res
 			"token": schema.StringAttribute{
 				Optional:    true,
 				Sensitive:   true,
-				Description: "Auth token for the Cursor Automations and Origin APIs. Required when the configuration manages automations or Origin resources. A raw key_ or crsr_ value is exchanged for a session token. Can also be set via CURSOR_TOKEN. Optional when api_key, team_api_key, organization_api_key, or pool_api_key is set and the stack does not manage automations.",
+				Description: "Auth token for the Cursor Automations and Origin APIs. Required when the configuration manages automations or Origin resources. A raw key_, crsr_, or grok_ value is exchanged for a session token. Can also be set via CURSOR_TOKEN. Optional when api_key, team_api_key, organization_api_key, or pool_api_key is set and the stack does not manage automations.",
 			},
 			"endpoint": schema.StringAttribute{
 				Optional:    true,
