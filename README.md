@@ -10,7 +10,7 @@ This repository is Braze's fork of [cursor/terraform-provider-cursor](https://gi
 
 ## Installation
 
-The fork is published to a private registry, not the public Terraform Registry. Type names match upstream, so moving an existing stack only changes the provider address.
+The fork is published to a private registry, not the public Terraform Registry. Type names match upstream, so moving an existing stack only changes the provider address. The registry host and the CLI configuration that reaches it are in internal documentation; `<registry-host>` below stands for that host.
 
 ```hcl
 terraform {
